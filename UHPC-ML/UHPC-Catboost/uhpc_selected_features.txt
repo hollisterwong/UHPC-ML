@@ -1,0 +1,18 @@
+Selected Features (Boruta)
+==================================================
+
+1. C
+2. SF
+3. QP
+4. FA
+5. S
+6. W
+7. SP
+8. Age
+9. SSV
+10. W_C_ratio
+11. Total_Binder
+12. Total_Fiber
+13. SF_C_ratio
+14. W_Binder_ratio
+15. Fiber_Aspect_Ratio
